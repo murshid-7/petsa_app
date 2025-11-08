@@ -13,6 +13,7 @@ class ProfileScreen extends StatelessWidget {
       body: SingleChildScrollView(
         child: Column(
           children: [
+            //iysdyaagdfdfu
             _buildHeader(context),
             const SizedBox(height: 24),
             _buildSettingsSection(context),
@@ -21,6 +22,9 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: 24),
             _buildLogoutButton(context),
             const SizedBox(height: 100),
+            //sdjffvdfffj
+            //dbfdfafajhf
+            //mcb  dfda fdf dffa fasff
           ],
         ),
       ),
