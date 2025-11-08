@@ -46,7 +46,6 @@ class ServiceTransaction {
   String get actionButtonText {
     switch (status) {
       case ServiceStatus.waitingForPayment:
-      //hdfhdfgf dfvfdf jfbhfbdj  ifbfdgfg
         return 'Pay Now';
       case ServiceStatus.ongoing:
         return serviceType == 'consultation' ? 'Rejoin Now' : 'View Updates';
